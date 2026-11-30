@@ -2,11 +2,11 @@
 
 AI Engineering student at **Ensimag & MSc MSIAM** (Grenoble INP/UGA) — NLP, Machine Learning, Generative AI.
 
-🔭 Currently building **AgriGuard-RAG**, an agentic RAG system over 5,277 French regulatory documents (E-Phy): hybrid BM25 + dense retrieval on Qdrant, intent router, FastAPI + React. Next step: multi-domain hybrid RAG (agri, medical, legal).
+- Currently building **AgriGuard-RAG**, an agentic RAG system over 5,277 French regulatory documents (E-Phy): hybrid BM25 + dense retrieval on Qdrant, intent router, FastAPI + React. Next step: multi-domain hybrid RAG (agri, medical, legal).
 
-🧠 Building **MyWorld** from scratch: a multilingual byte-level BPE tokenizer (8,192 vocab, 5 languages) and a from-scratch Transformer (encoder + decoder) in PyTorch — to be published on Hugging Face.
+- Building **MyWorld** from scratch: a multilingual byte-level BPE tokenizer (8,192 vocab, 5 languages) and a from-scratch Transformer (encoder + decoder) in PyTorch — to be published on Hugging Face.
 
-🔬 **SEMA-PICTO**: multimodal framework for semantic alignment and controlled pictogram generation (LoRA fine-tuning on Stable Diffusion).
+- **SEMA-PICTO**: multimodal framework for semantic alignment and controlled pictogram generation (LoRA fine-tuning on Stable Diffusion).
 
 ## Flagship projects
 
