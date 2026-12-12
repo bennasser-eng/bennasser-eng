@@ -22,6 +22,6 @@ Python · PyTorch · Hugging Face · LangChain / LangGraph · Qdrant · FastAPI 
 
 ## Contact
 
-📫 bennasser.ahmed83@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmed-bennasser-a6194730b/) · [Portfolio](https://bennasser-eng.github.io/portfolio_bennasser/)
+📫 bennasser.ahmed83@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmed-bennasser-a6194730b/) · [Portfolio](https://bennasser-eng.github.io)
 
 🎓 Seeking a 5–6 month end-of-study internship (PFE) in AI / ML from February 2027.
